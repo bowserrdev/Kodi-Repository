@@ -20,8 +20,11 @@ graphql_url = 'https://api.graphql.imdb.com/'
 # richieste che si presentano come provenienti dal sito. Misurato sul campo: il Referer da solo basta,
 # l'Origin da solo no, e lo User-Agent e' indifferente (anche uno del 2022 passa). Origin lo mandiamo
 # comunque perche' e' cio' che accompagna il Referer in un browser reale.
+# CloudFront later started rejecting POST requests missing X-Imdb-Client-Name with HTTP 403 (measured
+# Dec 2026); 'imdb-web-next' matches IMDb's own web client.
 graphql_headers = {'Content-Type': 'application/json', 'User-Agent': headers['User-Agent'],
-			'Origin': 'https://www.imdb.com', 'Referer': 'https://www.imdb.com/'}
+			'Origin': 'https://www.imdb.com', 'Referer': 'https://www.imdb.com/',
+			'X-Imdb-Client-Name': 'imdb-web-next'}
 more_like_this_url = 'title/%s'
 reviews_url = 'title/%s/reviews/?sort=num_votes,desc'
 trivia_url = 'title/%s/trivia'
