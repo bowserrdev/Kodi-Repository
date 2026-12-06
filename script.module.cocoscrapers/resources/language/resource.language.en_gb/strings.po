@@ -759,10 +759,6 @@ msgctxt "#32581"
 msgid "Proxy URL (e.g. http://user:pass@host:port)"
 msgstr ""
 
-msgctxt "#32582"
-msgid "Debrid Media Manager"
-msgstr ""
-
 msgctxt "#32583"
 msgid "ICV (Pack Capable)"
 msgstr ""

@@ -240,11 +240,6 @@
 						<heading>32573</heading>
 					</control>
 				</setting>
-				<setting id="provider.dmm" type="boolean" label="32582" help="">
-					<level>0</level>
-					<default>true</default>
-					<control type="toggle"/>
-				</setting>
 				<setting id="provider.icv" type="boolean" label="32583" help="">
 					<level>0</level>
 					<default>false</default>
