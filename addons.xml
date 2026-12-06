@@ -29,7 +29,7 @@
         <news>INFO: For latest changes see Changelog within Tools of add-on.</news>
     </extension>
 </addon>
-<addon id="repository.bowserr" name="Bowserr Repo" version="1.5.2" provider-name="Bowserr">
+<addon id="repository.bowserr" name="Bowserr Repo" version="1.5.3" provider-name="Bowserr">
     <requires>
         <import addon="xbmc.addon" version="12.0.0"/>
     </requires>
@@ -127,7 +127,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="script.module.cocoscrapers" name="CocoScrapers Module" version="1.5" provider-name="CocoJoe">
+<addon id="script.module.cocoscrapers" name="CocoScrapers Module" version="1.5.1" provider-name="CocoJoe">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
